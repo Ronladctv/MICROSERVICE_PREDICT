@@ -17,8 +17,8 @@ import logging
 logging.basicConfig(level=logging.INFO)
 
 app = FastAPI(
-    title="API de Forecasting de Ventas para Múltiples Productos (WMA/Croston Mensual)",
-    description="API que entrena modelos optimizados (WMA/Croston/Naive) y genera pronósticos usando un modelo binario enviado por el cliente."
+    title="API de Forecasting de Ventas para Múltiples Productos (Regresión OLS Log-Linear)",
+    description="API que entrena un modelo de Regresión de Mínimos Cuadrados Ordinarios (OLS) con Log-Linearización, Tendencia y Estacionalidad para cada producto, y genera pronósticos usando un modelo binario enviado por el cliente."
 )
 
 # --- Definición de Esquemas de Respuesta para la Predicción ---
